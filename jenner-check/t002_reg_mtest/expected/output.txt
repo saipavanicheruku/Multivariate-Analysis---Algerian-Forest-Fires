@@ -1,0 +1,278 @@
+                                            Multivariate Multiple Regression       03:37 Tuesday, December 8, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: FFMC                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   4  3127.29176  781.82294      2.55    0.0441
+                          Error                  95       29116  306.48388                    
+                          Corrected Total        99       32243                               
+
+                               Root MSE            17.50668    R-Square            0.0970
+                               Dependent Mean      56.32000    Adj R-Sq            0.0590
+                               Coeff Var           31.08431
+
+                                                  Parameter Estimates                        
+
+                          Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+                          -----------  --------  --------  --------------  --------  --------
+                          Intercept           1  82.60271        13.14344      6.28    <.0001
+                          Temperature         1  -0.89360         0.31741     -2.82    0.0059
+                          RH                  1  -0.03918         0.09194     -0.43    0.6709
+                          Ws                  1   0.25940         0.25776      1.01    0.3168
+                          Rain                1  -1.35201         1.57961     -0.86    0.3942
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: DMC                                                 
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   4  2060.98636  515.24659      1.58    0.1861
+                          Error                  95       30995  326.26046                    
+                          Corrected Total        99       33056                               
+
+                               Root MSE            18.06268    R-Square            0.0623
+                               Dependent Mean      31.19900    Adj R-Sq            0.0229
+                               Coeff Var           57.89507
+
+                                                  Parameter Estimates                        
+
+                          Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+                          -----------  --------  --------  --------------  --------  --------
+                          Intercept           1  37.56735        13.56087      2.77    0.0067
+                          Temperature         1  -0.09805         0.32750     -0.30    0.7653
+                          RH                  1  -0.07700         0.09486     -0.81    0.4190
+                          Ws                  1  -0.10646         0.26595     -0.40    0.6898
+                          Rain                1   3.62243         1.62978      2.22    0.0286
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: DC                                                 
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF   Squares      Square   F Value    Pr > F
+                          ---------------  --------  --------  ----------  --------  --------
+                          Model                   4     12379  3094.67828      0.80    0.5254
+                          Error                  95    365499  3847.36228                    
+                          Corrected Total        99    377878                                
+
+                               Root MSE            62.02711    R-Square            0.0328
+                               Dependent Mean     102.69900    Adj R-Sq           -0.0080
+                               Coeff Var           60.39699
+
+                                                  Parameter Estimates                         
+
+                          Variable           DF   Estimate  Standard Error   t Value  Pr > |t|
+                          -----------  --------  ---------  --------------  --------  --------
+                          Intercept           1  168.66920        46.56792      3.62    0.0005
+                          Temperature         1   -0.88376         1.12462     -0.79    0.4339
+                          RH                  1   -0.35552         0.32575     -1.09    0.2779
+                          Ws                  1   -1.12421         0.91326     -1.23    0.2214
+                          Rain                1    2.07296         5.59665      0.37    0.7119
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: ISI                                                 
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                   4   397.81311  99.45328      3.89    0.0057
+                          Error                  95  2429.29599  25.57154                    
+                          Corrected Total        99  2827.10910                              
+
+                               Root MSE             5.05683    R-Square            0.1407
+                               Dependent Mean       9.04700    Adj R-Sq            0.1045
+                               Coeff Var           55.89511
+
+                                                  Parameter Estimates                        
+
+                          Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+                          -----------  --------  --------  --------------  --------  --------
+                          Intercept           1  20.44922         3.79650      5.39    <.0001
+                          Temperature         1  -0.23887         0.09169     -2.61    0.0107
+                          RH                  1  -0.07391         0.02656     -2.78    0.0065
+                          Ws                  1  -0.00659         0.07445     -0.09    0.9296
+                          Rain                1   0.24309         0.45627      0.53    0.5954
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: BUI                                                 
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF    Squares     Square   F Value    Pr > F
+                          ---------------  --------  ---------  ---------  --------  --------
+                          Model                   4  737.21040  184.30260      0.46    0.7613
+                          Error                  95      37658  396.40292                    
+                          Corrected Total        99      38395                               
+
+                               Root MSE            19.90987    R-Square            0.0192
+                               Dependent Mean      32.36500    Adj R-Sq           -0.0221
+                               Coeff Var           61.51667
+
+                                                  Parameter Estimates                        
+
+                          Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+                          -----------  --------  --------  --------------  --------  --------
+                          Intercept           1  37.07227        14.94768      2.48    0.0149
+                          Temperature         1  -0.25328         0.36099     -0.70    0.4846
+                          RH                  1   0.04200         0.10456      0.40    0.6888
+                          Ws                  1  -0.01677         0.29314     -0.06    0.9545
+                          Rain                1   1.54626         1.79645      0.86    0.3916
+
+
+Multivariate Test: OVERALL
+                                                  Canonical Correlations and Eigenvalues of Inv(E)*H = CanRsq/(1-CanRsq)                                                  
+
+          Canonical Correlation  Adjusted Canonical Correlation  Approximate Standard Error  Squared Canonical Correlation  Eigenvalue  Difference  Proportion  Cumulative
+--------  ---------------------  ------------------------------  --------------------------  -----------------------------  ----------  ----------  ----------  ----------
+       1               0.504900                        0.447809                    0.074883                       0.254924      0.3421      0.2556      0.7331      0.7331
+       2               0.282236                        0.192719                    0.092498                       0.079657      0.0866      0.0599      0.1854      0.9185
+       3               0.161005                        0.056401                    0.097898                       0.025923      0.0266      0.0152      0.0570      0.9755
+       4               0.106312                               .                    0.099368                       0.011302      0.0114                  0.0245      1.0000
+
+                 Test of H0: The canonical correlations in the current row and all that follow are zero
+
+                           Likelihood Ratio  Approximate F Value    Num DF    Den DF    Pr > F
+                 --------  ----------------  -------------------  --------  --------  --------
+                        1        0.66039976                 2.02        20   302.763    0.0067
+                        2        0.88635260                 0.95        12   243.701    0.5002
+                        3        0.96306798                 0.59         6       186    0.7390
+                        4        0.98869770                 0.54         2        94    0.5861
+
+                                                Multivariate Statistics           
+                                                     S=4 M=0 N=44.5               
+
+                                      Statistic                    Value   P-Value
+                                      ----------------------  ----------  --------
+                                      Wilks' Lambda           0.66039976    0.0067
+                                      Pillai's Trace          0.37180662    0.0088
+                                      Hotelling-Lawley Trace  0.46674139    0.0055
+                                      Roy's Greatest Root     0.34214555    0.0028
+
+
+Multivariate Test: Temp_ONLY
+                                                  Canonical Correlations and Eigenvalues of Inv(E)*H = CanRsq/(1-CanRsq)                                                  
+
+          Canonical Correlation  Adjusted Canonical Correlation  Approximate Standard Error  Squared Canonical Correlation  Eigenvalue  Difference  Proportion  Cumulative
+--------  ---------------------  ------------------------------  --------------------------  -----------------------------  ----------  ----------  ----------  ----------
+       1               0.424897                        0.386531                    0.083636                       0.180537      0.2203                  1.0000      1.0000
+
+                 Test of H0: The canonical correlations in the current row and all that follow are zero
+
+                           Likelihood Ratio  Approximate F Value    Num DF    Den DF    Pr > F
+                 --------  ----------------  -------------------  --------  --------  --------
+                        1        0.81946262                 4.01         5        91    0.0025
+
+                                                Multivariate Statistics           
+                                                    S=1 M=1.5 N=44.5              
+
+                                      Statistic                    Value   P-Value
+                                      ----------------------  ----------  --------
+                                      Wilks' Lambda           0.81946262    0.0025
+                                      Pillai's Trace          0.18053738    0.0025
+                                      Hotelling-Lawley Trace  0.22031191    0.0025
+                                      Roy's Greatest Root     0.22031191    0.0025
+
+
+Multivariate Test: RH_X2ONLY
+                                                  Canonical Correlations and Eigenvalues of Inv(E)*H = CanRsq/(1-CanRsq)                                                  
+
+          Canonical Correlation  Adjusted Canonical Correlation  Approximate Standard Error  Squared Canonical Correlation  Eigenvalue  Difference  Proportion  Cumulative
+--------  ---------------------  ------------------------------  --------------------------  -----------------------------  ----------  ----------  ----------  ----------
+       1               0.332114                        0.277843                    0.090805                       0.110300      0.1240                  1.0000      1.0000
+
+                 Test of H0: The canonical correlations in the current row and all that follow are zero
+
+                           Likelihood Ratio  Approximate F Value    Num DF    Den DF    Pr > F
+                 --------  ----------------  -------------------  --------  --------  --------
+                        1        0.88969999                 2.26         5        91    0.0553
+
+                                                Multivariate Statistics           
+                                                    S=1 M=1.5 N=44.5              
+
+                                      Statistic                    Value   P-Value
+                                      ----------------------  ----------  --------
+                                      Wilks' Lambda           0.88969999    0.0553
+                                      Pillai's Trace          0.11030001    0.0553
+                                      Hotelling-Lawley Trace  0.12397439    0.0553
+                                      Roy's Greatest Root     0.12397439    0.0553
+
+
+Multivariate Test: Ws_ONLY
+                                                  Canonical Correlations and Eigenvalues of Inv(E)*H = CanRsq/(1-CanRsq)                                                  
+
+          Canonical Correlation  Adjusted Canonical Correlation  Approximate Standard Error  Squared Canonical Correlation  Eigenvalue  Difference  Proportion  Cumulative
+--------  ---------------------  ------------------------------  --------------------------  -----------------------------  ----------  ----------  ----------  ----------
+       1               0.167031                        0.046629                    0.099215                       0.027899      0.0287                  1.0000      1.0000
+
+                 Test of H0: The canonical correlations in the current row and all that follow are zero
+
+                           Likelihood Ratio  Approximate F Value    Num DF    Den DF    Pr > F
+                 --------  ----------------  -------------------  --------  --------  --------
+                        1        0.97210076                 0.52         5        91    0.7588
+
+                                                Multivariate Statistics           
+                                                    S=1 M=1.5 N=44.5              
+
+                                      Statistic                    Value   P-Value
+                                      ----------------------  ----------  --------
+                                      Wilks' Lambda           0.97210076    0.7588
+                                      Pillai's Trace          0.02789924    0.7588
+                                      Hotelling-Lawley Trace  0.02869995    0.7588
+                                      Roy's Greatest Root     0.02869995    0.7588
+
+
+Multivariate Test: Rain_ONLY
+                                                  Canonical Correlations and Eigenvalues of Inv(E)*H = CanRsq/(1-CanRsq)                                                  
+
+          Canonical Correlation  Adjusted Canonical Correlation  Approximate Standard Error  Squared Canonical Correlation  Eigenvalue  Difference  Proportion  Cumulative
+--------  ---------------------  ------------------------------  --------------------------  -----------------------------  ----------  ----------  ----------  ----------
+       1               0.252721                        0.176782                    0.095544                       0.063868      0.0682                  1.0000      1.0000
+
+                 Test of H0: The canonical correlations in the current row and all that follow are zero
+
+                           Likelihood Ratio  Approximate F Value    Num DF    Den DF    Pr > F
+                 --------  ----------------  -------------------  --------  --------  --------
+                        1        0.93613210                 1.24         5        91    0.2963
+
+                                                Multivariate Statistics           
+                                                    S=1 M=1.5 N=44.5              
+
+                                      Statistic                    Value   P-Value
+                                      ----------------------  ----------  --------
+                                      Wilks' Lambda           0.93613210    0.2963
+                                      Pillai's Trace          0.06386790    0.2963
+                                      Hotelling-Lawley Trace  0.06822531    0.2963
+                                      Roy's Greatest Root     0.06822531    0.2963
+

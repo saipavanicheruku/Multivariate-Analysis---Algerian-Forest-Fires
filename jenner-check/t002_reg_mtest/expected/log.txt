@@ -1,0 +1,30 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*Technique 4 - reads 100 sample rows inline instead of the .dat file */
+5          data ForestFire;
+6          infile datalines;
+7          input Region day month year Temperature RH Ws Rain FFMC DMC DC ISI BUI FWI Classes;
+8          datalines;
+109        ;
+110        run;
+NOTE: DATA WORK.FORESTFIRE
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set WORK.FORESTFIRE has 100 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+111        PROC REG;
+112        MODEL FFMC DMC DC ISI BUI = Temperature RH Ws Rain;
+113        TITLE 'Multivariate Multiple Regression';
+114        OVERALL: MTEST /CANPRINT MSTAT=EXACT;
+115        Temp_ONLY: MTEST Temperature /CANPRINT MSTAT=EXACT;
+116        RH_X2ONLY: MTEST RH /CANPRINT MSTAT=EXACT;
+117        Ws_ONLY: MTEST Ws /CANPRINT MSTAT=EXACT;
+118        Rain_ONLY: MTEST Rain /CANPRINT MSTAT=EXACT;
+119        RUN;
+NOTE: PROC REG data=WORK.FORESTFIRE
+

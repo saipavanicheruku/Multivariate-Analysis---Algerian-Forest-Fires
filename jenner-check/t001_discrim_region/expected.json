@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-08T03:37:18.120398Z",
+  "_captured_run_id": "r_0e0b0ad5318848438c166365f3478858",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FIRES has 100 observations and 15 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
